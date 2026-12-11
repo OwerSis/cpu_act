@@ -1036,6 +1036,135 @@
       transition: width 0.25s ease;
     }
 
+    /* Diccionario compacto de las 22 variables (Slide 3) */
+    .var-target-bar {
+      background: linear-gradient(90deg, #0F172A 0%, #1D4ED8 100%);
+      color: var(--white);
+      border-radius: 10px;
+      padding: 9px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-shrink: 0;
+    }
+
+    .var-target-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .var-target-tag {
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(147, 197, 253, 0.45);
+      color: #93C5FD;
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .var-target-code {
+      font-family: "Consolas", "Courier New", monospace;
+      font-size: 13.5px;
+      font-weight: 800;
+      background: #FFFFFF;
+      color: var(--blue-700);
+      padding: 2px 9px;
+      border-radius: 5px;
+    }
+
+    .var-group-title {
+      font-size: 11.4px;
+      font-weight: 800;
+      color: var(--navy-900);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 4px;
+    }
+
+    .var-group-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    table.var-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 10.6px;
+      line-height: 1.25;
+      background: var(--white);
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--slate-200);
+    }
+
+    table.var-table thead th {
+      background: var(--navy-900);
+      color: var(--white);
+      font-weight: 700;
+      text-align: left;
+      padding: 5px 8px;
+      font-size: 10.2px;
+      letter-spacing: 0.2px;
+    }
+
+    table.var-table tbody td {
+      padding: 4.2px 8px;
+      border-bottom: 1px solid var(--slate-200);
+      color: var(--navy-800);
+      vertical-align: middle;
+    }
+
+    table.var-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    table.var-table tbody tr:nth-child(even) {
+      background: #F8FAFC;
+    }
+
+    table.var-table code.vcode {
+      font-family: "Consolas", "Courier New", monospace;
+      font-size: 10.4px;
+      background: var(--slate-100);
+      color: var(--blue-700);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .var-star {
+      color: var(--amber-600);
+      font-size: 10.5px;
+      margin-left: 2px;
+      font-weight: 800;
+    }
+
+    .var-legend-box {
+      background: var(--amber-50);
+      border: 1px solid var(--amber-100);
+      border-left: 4px solid var(--amber-600);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 11px;
+      color: var(--navy-800);
+      line-height: 1.4;
+      margin-top: auto;
+    }
+
     /* =====================================================================
        ESTILOS DE IMPRESIÓN / EXPORTACIÓN A PDF (1 SLIDE = 1 PÁGINA 16:9)
        ===================================================================== */
@@ -1256,14 +1385,224 @@
 
         <footer class="slide-footer">
           <span><strong>UNA Puno</strong> · Ingeniería de Sistemas · Estructura de Datos Avanzadas</span>
-          <span class="page-num">2 / 10</span>
+          <span class="page-num">2 / 11</span>
         </footer>
       </section>
 
       <!-- ===================================================================
-           SLIDE 3: 1. PROBLEMA (DATASET Y VARIABLES)
+           SLIDE 3: 1. PROBLEMA (TRADUCCIÓN DE LAS 22 VARIABLES)
            =================================================================== -->
       <section class="slide" data-slide="3">
+        <header class="slide-header">
+          <div class="header-left">
+            <span class="section-tag">1. Problema · Diccionario de Variables</span>
+            <h2 class="slide-title">Traducción al Español de las 22 Variables del Dataset <code class="inline"
+                style="font-size:21px;">cpu_act</code></h2>
+          </div>
+          <span class="header-badge">1 Objetivo + 21 Predictoras · Muestreo cada 5 s</span>
+        </header>
+
+        <div class="slide-body" style="gap: 10px; padding-top: 14px; padding-bottom: 12px;">
+          <!-- Variable Objetivo -->
+          <div class="var-target-bar">
+            <div class="var-target-left">
+              <span class="var-target-tag">Variable Objetivo</span>
+              <span class="var-target-code">usr</span>
+              <strong>Porcentaje de CPU en modo usuario:</strong>
+              <span style="color: #E2E8F0;">De cada 100 s de CPU, cuántos dedica a programas de los usuarios en lugar de tareas internas del sistema o espera.</span>
+            </div>
+          </div>
+
+          <!-- 4 Familias de las 21 Variables Predictoras -->
+          <div style="display: grid; grid-template-columns: 0.96fr 1.04fr; gap: 14px; flex: 1; min-height: 0;">
+            <!-- Columna Izquierda: A (2) + B (7) + Leyenda -->
+            <div style="display: flex; flex-direction: column; gap: 10px; min-height: 0;">
+              <div>
+                <div class="var-group-title"><span class="var-group-dot" style="background: var(--blue-600);"></span>A. Memoria y Transferencias (2 variables)</div>
+                <table class="var-table">
+                  <thead>
+                    <tr>
+                      <th style="width: 17%;">Variable</th>
+                      <th style="width: 34%;">En español</th>
+                      <th style="width: 49%;">Explicación sencilla</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><code class="vcode">lread</code></td>
+                      <td><strong>Lecturas lógicas / s</strong></td>
+                      <td>Datos leídos pasados de memoria del sistema al programa.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="vcode">lwrite</code></td>
+                      <td><strong>Escrituras lógicas / s</strong></td>
+                      <td>Datos escritos desde el programa hacia memoria del sistema.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div>
+                <div class="var-group-title"><span class="var-group-dot" style="background: var(--teal-600);"></span>B. Llamadas al Sistema y Procesos (7 variables)</div>
+                <table class="var-table">
+                  <thead>
+                    <tr>
+                      <th style="width: 17%;">Variable</th>
+                      <th style="width: 34%;">En español</th>
+                      <th style="width: 49%;">Explicación sencilla</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><code class="vcode">scall</code><span class="var-star">&#9733;</span></td>
+                      <td><strong>Llamadas al sistema / s</strong></td>
+                      <td>Total de peticiones por segundo que los programas hacen al SO.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="vcode">sread</code><span class="var-star">&#9733;</span></td>
+                      <td><strong>Llamadas lectura / s</strong></td>
+                      <td>Peticiones <code class="vcode">read</code> por segundo para leer información.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="vcode">swrite</code></td>
+                      <td><strong>Llamadas escritura / s</strong></td>
+                      <td>Peticiones <code class="vcode">write</code> por segundo para guardar datos.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="vcode">fork</code><span class="var-star">&#9733;</span></td>
+                      <td><strong>Creación procesos / s</strong></td>
+                      <td>Nuevos procesos (copias de un programa) creados por segundo.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="vcode">exec</code><span class="var-star">&#9733;</span></td>
+                      <td><strong>Ejecución programas / s</strong></td>
+                      <td>Programas distintos lanzados o ejecutados por segundo.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="vcode">rchar</code><span class="var-star">&#9733;</span></td>
+                      <td><strong>Caracteres leídos / s</strong></td>
+                      <td>Total de bytes/caracteres leídos mediante llamadas <code class="vcode">read</code>.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="vcode">wchar</code><span class="var-star">&#9733;</span></td>
+                      <td><strong>Caracteres escritos / s</strong></td>
+                      <td>Total de bytes/caracteres escritos mediante llamadas <code class="vcode">write</code>.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="var-legend-box">
+                <strong style="color: var(--amber-600);">&#9733; Top 10 Variables Más Correlacionadas con <code class="vcode">usr</code></strong> en el mapa de calor.<br />
+                Todas las métricas fueron recolectadas cada <strong>5 segundos</strong> en una estación Unix multiusuario (<em>Sun Sparcstation 20/712</em>, 128 MB RAM).
+              </div>
+            </div>
+
+            <!-- Columna Derecha: C (9) + D (3) -->
+            <div style="display: flex; flex-direction: column; gap: 10px; min-height: 0;">
+              <div>
+                <div class="var-group-title"><span class="var-group-dot" style="background: var(--violet-600);"></span>C. Paginación y Fallos de Memoria Virtual (9 variables)</div>
+                <table class="var-table">
+                  <thead>
+                    <tr>
+                      <th style="width: 17%;">Variable</th>
+                      <th style="width: 34%;">En español</th>
+                      <th style="width: 49%;">Explicación sencilla</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><code class="vcode">pgout</code></td>
+                      <td><strong>Solicitudes salida pág. / s</strong></td>
+                      <td>Veces/s que el SO decide sacar datos de RAM hacia el disco.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="vcode">ppgout</code></td>
+                      <td><strong>Páginas enviadas disco / s</strong></td>
+                      <td>Páginas movidas efectivamente de la RAM al disco por segundo.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="vcode">pgfree</code></td>
+                      <td><strong>Páginas liberadas / s</strong></td>
+                      <td>Páginas pasadas por segundo a la lista de memoria libre.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="vcode">pgscan</code></td>
+                      <td><strong>Páginas escaneadas / s</strong></td>
+                      <td>Páginas revisadas por segundo para verificar si pueden liberarse.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="vcode">atch</code></td>
+                      <td><strong>Páginas recuperadas / s</strong></td>
+                      <td>Páginas halladas aún en RAM, evitando leer desde el disco.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="vcode">pgin</code></td>
+                      <td><strong>Solicitudes entrada pág. / s</strong></td>
+                      <td>Veces/s que el SO pide traer datos del disco de vuelta a RAM.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="vcode">ppgin</code></td>
+                      <td><strong>Páginas traídas disco / s</strong></td>
+                      <td>Páginas reales cargadas del disco hacia la RAM por segundo.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="vcode">pflt</code><span class="var-star">&#9733;</span></td>
+                      <td><strong>Fallos por protección / s</strong></td>
+                      <td>Avisos al modificar memoria protegida/compartida (<em>copy-on-write</em>).</td>
+                    </tr>
+                    <tr>
+                      <td><code class="vcode">vflt</code><span class="var-star">&#9733;</span></td>
+                      <td><strong>Fallos por traducción / s</strong></td>
+                      <td>Avisos cuando una dirección no está en la tabla rápida de RAM.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div>
+                <div class="var-group-title"><span class="var-group-dot" style="background: var(--amber-600);"></span>D. Cola de Procesos y Recursos Libres (3 variables)</div>
+                <table class="var-table">
+                  <thead>
+                    <tr>
+                      <th style="width: 17%;">Variable</th>
+                      <th style="width: 34%;">En español</th>
+                      <th style="width: 49%;">Explicación sencilla</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><code class="vcode">runqsz</code><span class="var-star">&#9733;</span></td>
+                      <td><strong>Cola de ejecución</strong></td>
+                      <td>Procesos haciendo fila por turno de CPU (2.ª corr.: <strong>−0.63</strong>).</td>
+                    </tr>
+                    <tr>
+                      <td><code class="vcode">freemem</code></td>
+                      <td><strong>Memoria RAM libre</strong></td>
+                      <td>Páginas de memoria RAM disponibles de inmediato para usuarios.</td>
+                    </tr>
+                    <tr>
+                      <td><code class="vcode">freeswap</code><span class="var-star">&#9733;</span></td>
+                      <td><strong>Espacio libre de <em>swap</em></strong></td>
+                      <td>Bloques de disco como memoria de emergencia (1.ª corr.: <strong>+0.68</strong>).</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span><strong>UNA Puno</strong> · Diccionario Completo de Telemetría del Dataset cpu_act (22 Variables)</span>
+          <span class="page-num">3 / 11</span>
+        </footer>
+      </section>
+
+      <!-- ===================================================================
+           SLIDE 4: 1. PROBLEMA (DATASET Y VARIABLES)
+           =================================================================== -->
+      <section class="slide" data-slide="4">
         <header class="slide-header">
           <div class="header-left">
             <span class="section-tag">1. Problema · Exploración de Datos (EDA)</span>
@@ -1350,14 +1689,14 @@
 
         <footer class="slide-footer">
           <span><strong>UNA Puno</strong> · Análisis Exploratorio sobre dataset_197.arff (DELVE)</span>
-          <span class="page-num">3 / 10</span>
+          <span class="page-num">4 / 11</span>
         </footer>
       </section>
 
       <!-- ===================================================================
-           SLIDE 4: 2. OBJETIVO
+           SLIDE 5: 2. OBJETIVO
            =================================================================== -->
-      <section class="slide" data-slide="4">
+      <section class="slide" data-slide="5">
         <header class="slide-header">
           <div class="header-left">
             <span class="section-tag">2. Objetivo</span>
@@ -1420,14 +1759,14 @@
 
         <footer class="slide-footer">
           <span><strong>UNA Puno</strong> · Ingeniería de Sistemas · Estructura de Datos Avanzadas</span>
-          <span class="page-num">4 / 10</span>
+          <span class="page-num">5 / 11</span>
         </footer>
       </section>
 
       <!-- ===================================================================
-           SLIDE 5: 3. MÉTODOS (PREPROCESAMIENTO Y PIPELINE)
+           SLIDE 6: 3. MÉTODOS (PREPROCESAMIENTO Y PIPELINE)
            =================================================================== -->
-      <section class="slide" data-slide="5">
+      <section class="slide" data-slide="6">
         <header class="slide-header">
           <div class="header-left">
             <span class="section-tag">3. Métodos · Metodología Experimental</span>
@@ -1511,14 +1850,14 @@
 
         <footer class="slide-footer">
           <span><strong>UNA Puno</strong> · Metodología Experimental Reproducible</span>
-          <span class="page-num">5 / 10</span>
+          <span class="page-num">6 / 11</span>
         </footer>
       </section>
 
       <!-- ===================================================================
-           SLIDE 6: 3. MÉTODOS (MODELOS Y ESTRUCTURAS DE DATOS)
+           SLIDE 7: 3. MÉTODOS (MODELOS Y ESTRUCTURAS DE DATOS)
            =================================================================== -->
-      <section class="slide" data-slide="6">
+      <section class="slide" data-slide="7">
         <header class="slide-header">
           <div class="header-left">
             <span class="section-tag">3. Métodos · Arquitectura Algorítmica</span>
@@ -1610,14 +1949,14 @@
 
         <footer class="slide-footer">
           <span><strong>UNA Puno</strong> · Comparativa de Estructuras Internas y Complejidad</span>
-          <span class="page-num">6 / 10</span>
+          <span class="page-num">7 / 11</span>
         </footer>
       </section>
 
       <!-- ===================================================================
-           SLIDE 7: 4. RESULTADOS (TABLA COMPARATIVA Y MÉTRICAS)
+           SLIDE 8: 4. RESULTADOS (TABLA COMPARATIVA Y MÉTRICAS)
            =================================================================== -->
-      <section class="slide" data-slide="7">
+      <section class="slide" data-slide="8">
         <header class="slide-header">
           <div class="header-left">
             <span class="section-tag">4. Resultados · Desempeño Cuantitativo</span>
@@ -1713,14 +2052,14 @@
 
         <footer class="slide-footer">
           <span><strong>UNA Puno</strong> · Resultados Reales Ejecutados en proyecto_regresion_cpu_act.ipynb</span>
-          <span class="page-num">7 / 10</span>
+          <span class="page-num">8 / 11</span>
         </footer>
       </section>
 
       <!-- ===================================================================
-           SLIDE 8: 4. RESULTADOS (VALORES REALES VS. PREDICHOS)
+           SLIDE 9: 4. RESULTADOS (VALORES REALES VS. PREDICHOS)
            =================================================================== -->
-      <section class="slide" data-slide="8">
+      <section class="slide" data-slide="9">
         <header class="slide-header">
           <div class="header-left">
             <span class="section-tag">4. Resultados · Ajuste Visual por Modelo</span>
@@ -1767,14 +2106,14 @@
 
         <footer class="slide-footer">
           <span><strong>UNA Puno</strong> · Diagnóstico Visual de Predicciones sobre Conjunto de Prueba</span>
-          <span class="page-num">8 / 10</span>
+          <span class="page-num">9 / 11</span>
         </footer>
       </section>
 
       <!-- ===================================================================
-           SLIDE 9: 4. RESULTADOS (ERRORES Y COSTO COMPUTACIONAL)
+           SLIDE 10: 4. RESULTADOS (ERRORES Y COSTO COMPUTACIONAL)
            =================================================================== -->
-      <section class="slide" data-slide="9">
+      <section class="slide" data-slide="10">
         <header class="slide-header">
           <div class="header-left">
             <span class="section-tag">4. Resultados · Diagnóstico y Eficiencia</span>
@@ -1824,14 +2163,14 @@
 
         <footer class="slide-footer">
           <span><strong>UNA Puno</strong> · Análisis de Residuales y Frontera Eficiente de Pareto</span>
-          <span class="page-num">9 / 10</span>
+          <span class="page-num">10 / 11</span>
         </footer>
       </section>
 
       <!-- ===================================================================
-           SLIDE 10: CONCLUSIONES Y CÓDIGO REPRODUCIBLE
+           SLIDE 11: CONCLUSIONES Y CÓDIGO REPRODUCIBLE
            =================================================================== -->
-      <section class="slide" data-slide="10">
+      <section class="slide" data-slide="11">
         <header class="slide-header">
           <div class="header-left">
             <span class="section-tag">5. Conclusiones y Reproducibilidad</span>
@@ -1921,7 +2260,7 @@
         <footer class="slide-footer">
           <span><strong>Royer Apaza Quispe</strong> · Aplicación y Análisis Comparativo de Modelos de Regresión
             (cpu_act)</span>
-          <span class="page-num">10 / 10</span>
+          <span class="page-num">11 / 11</span>
         </footer>
       </section>
 
@@ -1934,7 +2273,7 @@
     <div class="nav-progress" aria-hidden="true">
       <div class="nav-progress-fill" id="progressFill"></div>
     </div>
-    <span class="nav-counter" id="slideCounter">1 / 10</span>
+    <span class="nav-counter" id="slideCounter">1 / 11</span>
     <button class="nav-btn" id="btnNext" title="Siguiente diapositiva (→)">Siguiente &#8594;</button>
     <button class="nav-btn" id="btnPrint" title="Exportar a PDF (Ctrl + P)">PDF</button>
   </nav>
