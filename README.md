@@ -3,6 +3,7 @@
 **Universidad Nacional del Altiplano (UNA - Puno)**  
 **Escuela Profesional de Ingeniería de Sistemas**  
 **Curso:** Estructura de Datos Avanzadas  
+**Docente:** Ing. Juarez Ruelas Jose Luis  
 **Estudiante:** Royer Apaza Quispe  
 
 ---
@@ -11,7 +12,11 @@
 
 Estudio empírico y comparativo de **cinco modelos de regresión supervisada** aplicados al dataset **Computer Activity (`cpu_act` / `dataset_197.arff`)** — 8,192 registros y 21 variables de telemetría de sistema operativo — para predecir el porcentaje de tiempo de CPU en modo usuario (`usr`).
 
-El proyecto analiza tanto el desempeño predictivo ($R^2$, RMSE, MAE, MSE) como el impacto de las **estructuras de datos internas** de cada algoritmo (matrices densas/SVD, KD-Tree, árbol binario CART, matriz de kernel/vectores de soporte y tensores de pesos neuronales) en el costo computacional.
+El proyecto integra:
+1. **Exploración y comportamiento real de los datos del problema** (`usr` frente a `freeswap`, `runqsz` y `vflt`, distribución asimétrica y matriz de correlación).
+2. **Selección formal de hiperparámetros sin *data leakage*** mediante **Validación Cruzada ($K$-Fold CV)** y **`GridSearchCV`** exclusivamente sobre `X_train`.
+3. **Interpretación geométrica de cómo entiende el problema cada modelo** (rectas, escalones, promedios locales y curvas suaves sobre datos reales) junto con diagnóstico de identidad ($y = x$) y residuales.
+4. **Análisis asintótico del costo computacional (Notación Big-O)** independiente del hardware para entrenamiento e inferencia según las estructuras de datos internas.
 
 ---
 
@@ -19,16 +24,20 @@ El proyecto analiza tanto el desempeño predictivo ($R^2$, RMSE, MAE, MSE) como 
 
 ```text
 cpu_act/
-├── dataset_197.arff                   # Dataset original DELVE (8,192 x 22, formato ARFF)
-├── proyecto_regresion_cpu_act.ipynb   # Jupyter Notebook ejecutado y reproducible (random_state=42)
-├── presentacion.html                  # Presentación ejecutiva 16:9 (exportable a PDF con Ctrl+P)
-├── imagenes/                          # Gráficos exportados en alta resolución (300 DPI)
+├── dataset_197.arff                                                           # Dataset original DELVE (8,192 x 22, ARFF)
+├── proyecto_regresion_cpu_act.ipynb                                           # Notebook ejecutado y reproducible (random_state=42)
+├── presentacion.html                                                          # Presentación editorial 16:9 (14 slides, lista para PDF)
+├── Aplicación y Análisis Comparativo de Modelos de Regresión — cpu_act _ UNA Puno.pdf
+├── imagenes/                                                                  # 9 gráficos científicos a 300 DPI
 │   ├── 01_distribucion_usr.png
-│   ├── 02_correlacion_top.png
-│   ├── 03_comparativa_metricas.png
-│   ├── 04_real_vs_predicho.png
-│   ├── 05_analisis_errores.png
-│   └── 06_costo_computacional.png
+│   ├── 02_comportamiento_datos.png
+│   ├── 03_correlacion_top.png
+│   ├── 04_ajuste_hiperparametros.png
+│   ├── 05_comparativa_metricas.png
+│   ├── 06_comprension_modelos.png
+│   ├── 07_real_vs_predicho.png
+│   ├── 08_analisis_errores.png
+│   └── 09_complejidad_asintotica.png
 └── README.md
 ```
 
@@ -36,13 +45,13 @@ cpu_act/
 
 ## Resumen de Resultados (Conjunto de Prueba, $n_{\text{test}} = 1{,}639$)
 
-| Ranking | Modelo | Estructura Interna | $R^2$ | RMSE (%) | MAE (%) | MSE | Tiempo Fit (s) |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **1** | **ANNR** (`MLPRegressor (256, 128, 64)`) | Tensores / matrices densas de pesos (46,849 params) | **0.9755** | **2.7097** | **1.9418** | **7.3423** | 11.9007 |
-| **2** | **SVMR** (`SVR RBF C=300, γ=0.01, ε=0.5`) | Matriz de Kernel RBF + 5,231 vectores de soporte | **0.9715** | **2.9245** | **1.9480** | **8.5527** | 4.8545 |
-| **3** | **DTR** (`DecisionTreeRegressor max_depth=10`) | Árbol binario CART (881 nodos, 441 hojas) | 0.9649 | 3.2419 | 2.2181 | 10.5100 | 0.0582 |
-| **4** | **KNNR** (`KNeighborsRegressor k=7, kd_tree`) | Árbol espacial KD-Tree (6,553 puntos) | 0.9255 | 4.7257 | 2.1979 | 22.3321 | 0.0310 |
-| **5** | **Regresión Lineal** (`LinearRegression`) | Matrices densas y descomposición SVD | 0.7371 | 8.8765 | 5.9679 | 78.7925 | 0.0204 |
+| Pos. | Modelo (Hiperparámetros vía CV) | Estructura Interna | $R^2$ | RMSE (%) | MAE (%) | MSE | Complejidad Fit | Complejidad Pred |
+| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1.º** | **ANNR** (`MLP (128, 64, 32)`, ReLU, *early stopping*) | Matrices densas de pesos (13,185 params · 89 épocas) | **0.9753** | **2.7200** | **1.9172** | **7.3986** | `O(E·n·W)` | `O(W)` |
+| **2.º** | **SVMR** (`SVR RBF`, `C=300`, `γ=0.01`, `ε=0.5`) | Matriz de Kernel RBF + 5,231 vectores de soporte | **0.9715** | **2.9245** | **1.9480** | **8.5527** | `O(n²·d)–O(n³)` | `O(n_sv·d)` |
+| **3.º** | **DTR** (`CART`, `max_depth=10`) | Árbol binario (881 nodos · 441 hojas) | 0.9649 | 3.2419 | 2.2181 | 10.5100 | `O(d·n log n·h)` | `O(h)` |
+| **4.º** | **KNNR** (`k=3`, `algorithm='kd_tree'`) | Árbol espacial KD-Tree (6,553 nodos) | 0.9397 | 4.2520 | 2.2184 | 18.0796 | `O(d·n log n)` | `O(log n)–O(d·n)` |
+| **5.º** | **Regresión Lineal** (OLS / SVD) | Matrices densas y descomposición SVD | 0.7371 | 8.8765 | 5.9679 | 78.7925 | `O(n·d²)` | `O(d)` |
 
 ---
 
@@ -57,5 +66,5 @@ cpu_act/
    ```bash
    pip install numpy pandas scipy scikit-learn matplotlib seaborn jupyter
    ```
-3. Abrir y ejecutar `proyecto_regresion_cpu_act.ipynb` (o abrirlo directamente en Google Colab).
-4. Para visualizar la presentación, abrir `presentacion.html` en Chrome y presionar `Ctrl + P` → **Guardar como PDF** (con gráficos en segundo plano activados).
+3. Ejecutar `proyecto_regresion_cpu_act.ipynb` (o abrir directamente en Google Colab).
+4. Para visualizar o reexportar la presentación: abrir `presentacion.html` en Chrome y presionar `Ctrl + P` → **Guardar como PDF** (con gráficos en segundo plano activados).
