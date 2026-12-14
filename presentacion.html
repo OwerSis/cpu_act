@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -40,7 +41,8 @@
       padding: 0;
     }
 
-    html, body {
+    html,
+    body {
       width: 100%;
       height: 100%;
       font-family: var(--font-sans);
@@ -346,10 +348,21 @@
       gap: 8px;
     }
 
-    .editorial-block.accent-burgundy { border-top-color: var(--burgundy); }
-    .editorial-block.accent-forest { border-top-color: var(--forest); }
-    .editorial-block.accent-steel { border-top-color: var(--steel); }
-    .editorial-block.accent-gold { border-top-color: var(--gold); }
+    .editorial-block.accent-burgundy {
+      border-top-color: var(--burgundy);
+    }
+
+    .editorial-block.accent-forest {
+      border-top-color: var(--forest);
+    }
+
+    .editorial-block.accent-steel {
+      border-top-color: var(--steel);
+    }
+
+    .editorial-block.accent-gold {
+      border-top-color: var(--gold);
+    }
 
     .block-num {
       font-family: var(--font-serif);
@@ -471,8 +484,14 @@
       font-weight: 600;
     }
 
-    .num { text-align: right; font-variant-numeric: tabular-nums; }
-    .ctr { text-align: center; }
+    .num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ctr {
+      text-align: center;
+    }
 
     .m-swatch {
       display: inline-block;
@@ -576,7 +595,9 @@
       color: var(--body);
     }
 
-    table.v-table tbody tr:nth-child(even) { background: #FAFBFD; }
+    table.v-table tbody tr:nth-child(even) {
+      background: #FAFBFD;
+    }
 
     table.v-table code {
       font-family: var(--font-mono);
@@ -691,7 +712,9 @@
       transition: opacity 0.2s ease;
     }
 
-    .nav-bar:hover { opacity: 1; }
+    .nav-bar:hover {
+      opacity: 1;
+    }
 
     .nav-btn {
       background: transparent;
@@ -735,7 +758,8 @@
         print-color-adjust: exact !important;
       }
 
-      html, body {
+      html,
+      body {
         width: 1280px !important;
         height: auto !important;
         margin: 0 !important;
@@ -782,6 +806,7 @@
     }
   </style>
 </head>
+
 <body>
 
   <main class="stage">
@@ -857,20 +882,30 @@
         </header>
 
         <div class="slide-body" style="justify-content: space-between;">
-          <div class="note-strip" style="display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; align-items: center; gap: 16px; background: var(--ink); color: #FFFFFF; border-left: 5px solid var(--gold); padding: 14px 20px;">
+          <div class="note-strip"
+            style="display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; align-items: center; gap: 16px; background: var(--ink); color: #FFFFFF; border-left: 5px solid var(--gold); padding: 14px 20px;">
             <div>
-              <div style="font-size: 10.5px; text-transform: uppercase; letter-spacing: 1px; color: #E3C37A; font-weight: 700;">Entrada (21 Variables)</div>
-              <div style="font-size: 12.8px; margin-top: 3px; color: #E2E8F0;">Contadores del kernel cada 5 s: llamadas al sistema, memoria, paginación y cola de procesos.</div>
+              <div
+                style="font-size: 10.5px; text-transform: uppercase; letter-spacing: 1px; color: #E3C37A; font-weight: 700;">
+                Entrada (21 Variables)</div>
+              <div style="font-size: 12.8px; margin-top: 3px; color: #E2E8F0;">Contadores del kernel cada 5 s: llamadas
+                al sistema, memoria, paginación y cola de procesos.</div>
             </div>
             <div style="font-size: 20px; color: #E3C37A;">&#8594;</div>
             <div>
-              <div style="font-size: 10.5px; text-transform: uppercase; letter-spacing: 1px; color: #E3C37A; font-weight: 700;">Modelado &amp; Estructuras</div>
-              <div style="font-size: 12.8px; margin-top: 3px; color: #E2E8F0;">Matrices SVD, KD-Tree, árbol binario CART, matriz de kernel RBF y tensores MLP.</div>
+              <div
+                style="font-size: 10.5px; text-transform: uppercase; letter-spacing: 1px; color: #E3C37A; font-weight: 700;">
+                Modelado &amp; Estructuras</div>
+              <div style="font-size: 12.8px; margin-top: 3px; color: #E2E8F0;">Matrices SVD, KD-Tree, árbol binario
+                CART, matriz de kernel RBF y tensores MLP.</div>
             </div>
             <div style="font-size: 20px; color: #E3C37A;">&#8594;</div>
             <div>
-              <div style="font-size: 10.5px; text-transform: uppercase; letter-spacing: 1px; color: #E3C37A; font-weight: 700;">Salida Continua</div>
-              <div style="font-size: 12.8px; margin-top: 3px; color: #E2E8F0;">Porcentaje de CPU en modo usuario (<strong style="color:#FFFFFF;">usr</strong>, rango 0% a 99%).</div>
+              <div
+                style="font-size: 10.5px; text-transform: uppercase; letter-spacing: 1px; color: #E3C37A; font-weight: 700;">
+                Salida Continua</div>
+              <div style="font-size: 12.8px; margin-top: 3px; color: #E2E8F0;">Porcentaje de CPU en modo usuario
+                (<strong style="color:#FFFFFF;">usr</strong>, rango 0% a 99%).</div>
             </div>
           </div>
 
@@ -879,11 +914,14 @@
               <div class="block-num">01</div>
               <div class="block-title">Escenario del Servidor</div>
               <p class="block-text">
-                Los datos provienen de una estación Unix multiusuario (<em>Sun Sparcstation 20/712</em>, 128 MB RAM) bajo cargas simultáneas de edición, red y cálculo científico.
+                Los datos provienen de una estación Unix multiusuario (<em>Sun Sparcstation 20/712</em>, 128 MB RAM)
+                bajo cargas simultáneas de edición, red y cálculo científico.
               </p>
               <ul class="clean-list">
-                <li>La CPU reparte su tiempo entre <strong>usuario (<code class="ic">usr</code>)</strong>, sistema (<code class="ic">sys</code>), espera E/S (<code class="ic">wio</code>) e inactividad.</li>
-                <li>Anticipar <code class="ic">usr</code> permite detectar saturación antes de degradar el servicio.</li>
+                <li>La CPU reparte su tiempo entre <strong>usuario (<code class="ic">usr</code>)</strong>, sistema
+                  (<code class="ic">sys</code>), espera E/S (<code class="ic">wio</code>) e inactividad.</li>
+                <li>Anticipar <code class="ic">usr</code> permite detectar saturación antes de degradar el servicio.
+                </li>
               </ul>
             </div>
 
@@ -891,11 +929,14 @@
               <div class="block-num">02</div>
               <div class="block-title">Naturaleza No Lineal</div>
               <p class="block-text">
-                El rendimiento de un sistema operativo no decae de forma proporcional, sino que exhibe umbrales críticos y efectos de contención entre subsistemas.
+                El rendimiento de un sistema operativo no decae de forma proporcional, sino que exhibe umbrales críticos
+                y efectos de contención entre subsistemas.
               </p>
               <ul class="clean-list">
-                <li>Cuando se agota el <em>swap</em> o crece la cola (<code class="ic">runqsz</code>), <code class="ic">usr</code> colapsa súbitamente hacia 0%.</li>
-                <li>Existe fuerte multicolinealidad (<code class="ic">r &gt; 0.93</code>) entre fallos de página y <code class="ic">fork</code>.</li>
+                <li>Cuando se agota el <em>swap</em> o crece la cola (<code class="ic">runqsz</code>), <code
+                    class="ic">usr</code> colapsa súbitamente hacia 0%.</li>
+                <li>Existe fuerte multicolinealidad (<code class="ic">r &gt; 0.93</code>) entre fallos de página y <code
+                    class="ic">fork</code>.</li>
               </ul>
             </div>
 
@@ -903,18 +944,21 @@
               <div class="block-num">03</div>
               <div class="block-title">Enfoque en Ing. de Sistemas</div>
               <p class="block-text">
-                Desde <strong>Estructura de Datos Avanzadas</strong>, evaluar un modelo exige analizar tanto su error predictivo como su escalabilidad asintótica independiente del hardware.
+                Desde <strong>Estructura de Datos Avanzadas</strong>, evaluar un modelo exige analizar tanto su error
+                predictivo como su escalabilidad asintótica independiente del hardware.
               </p>
               <ul class="clean-list">
                 <li>Sustento técnico para balanceo de carga, monitoreo y planificación de capacidad.</li>
-                <li>Criterio objetivo de diseño: precisión (<code class="ic">R²</code>, <code class="ic">RMSE</code>) frente a complejidad <code class="ic">O(·)</code>.</li>
+                <li>Criterio objetivo de diseño: precisión (<code class="ic">R²</code>, <code class="ic">RMSE</code>)
+                  frente a complejidad <code class="ic">O(·)</code>.</li>
               </ul>
             </div>
           </div>
         </div>
 
         <footer class="slide-footer">
-          <span><strong>UNA Puno</strong> · Escuela Profesional de Ingeniería de Sistemas · Estructura de Datos Avanzadas</span>
+          <span><strong>UNA Puno</strong> · Escuela Profesional de Ingeniería de Sistemas · Estructura de Datos
+            Avanzadas</span>
           <span class="page-num">02 / 14</span>
         </footer>
       </section>
@@ -926,7 +970,8 @@
         <header class="slide-header">
           <div class="header-left">
             <span class="section-kicker">01 · Planteamiento del Problema · Diccionario de Variables</span>
-            <h2 class="slide-title">Traducción al Español de las 22 Variables del Dataset <code class="ic" style="font-size:20px;">cpu_act</code></h2>
+            <h2 class="slide-title">Traducción al Español de las 22 Variables del Dataset <code class="ic"
+                style="font-size:20px;">cpu_act</code></h2>
           </div>
           <div class="header-meta">1 Objetivo + 21 Predictoras · Muestreo cada 5 s</div>
         </header>
@@ -935,7 +980,8 @@
           <div class="target-banner">
             <span class="t-tag">Variable Objetivo</span>
             <span class="t-code">usr</span>
-            <span><strong>Porcentaje de CPU en modo usuario:</strong> de cada 100 s de CPU, cuántos dedica a ejecutar programas de los usuarios frente a tareas del kernel o espera.</span>
+            <span><strong>Porcentaje de CPU en modo usuario:</strong> de cada 100 s de CPU, cuántos dedica a ejecutar
+              programas de los usuarios frente a tareas del kernel o espera.</span>
           </div>
 
           <div style="display: grid; grid-template-columns: 0.97fr 1.03fr; gap: 18px; flex: 1; min-height: 0;">
@@ -944,10 +990,24 @@
               <div>
                 <div class="vg-title">A. Memoria y Transferencias (2 variables)</div>
                 <table class="v-table">
-                  <thead><tr><th style="width:17%;">Variable</th><th style="width:34%;">En español</th><th>Explicación sencilla</th></tr></thead>
+                  <thead>
+                    <tr>
+                      <th style="width:17%;">Variable</th>
+                      <th style="width:34%;">En español</th>
+                      <th>Explicación sencilla</th>
+                    </tr>
+                  </thead>
                   <tbody>
-                    <tr><td><code>lread</code></td><td><strong>Lecturas lógicas / s</strong></td><td>Datos leídos pasados de memoria del sistema al programa.</td></tr>
-                    <tr><td><code>lwrite</code></td><td><strong>Escrituras lógicas / s</strong></td><td>Datos escritos desde el programa hacia memoria del sistema.</td></tr>
+                    <tr>
+                      <td><code>lread</code></td>
+                      <td><strong>Lecturas lógicas / s</strong></td>
+                      <td>Datos leídos pasados de memoria del sistema al programa.</td>
+                    </tr>
+                    <tr>
+                      <td><code>lwrite</code></td>
+                      <td><strong>Escrituras lógicas / s</strong></td>
+                      <td>Datos escritos desde el programa hacia memoria del sistema.</td>
+                    </tr>
                   </tbody>
                 </table>
               </div>
@@ -955,21 +1015,57 @@
               <div>
                 <div class="vg-title">B. Llamadas al Sistema y Procesos (7 variables)</div>
                 <table class="v-table">
-                  <thead><tr><th style="width:17%;">Variable</th><th style="width:34%;">En español</th><th>Explicación sencilla</th></tr></thead>
+                  <thead>
+                    <tr>
+                      <th style="width:17%;">Variable</th>
+                      <th style="width:34%;">En español</th>
+                      <th>Explicación sencilla</th>
+                    </tr>
+                  </thead>
                   <tbody>
-                    <tr><td><code>scall</code><span class="star-mark">&#9733;</span></td><td><strong>Llamadas al sistema / s</strong></td><td>Total de peticiones por segundo de los programas al SO.</td></tr>
-                    <tr><td><code>sread</code><span class="star-mark">&#9733;</span></td><td><strong>Llamadas lectura / s</strong></td><td>Peticiones <code>read</code> por segundo para leer datos.</td></tr>
-                    <tr><td><code>swrite</code></td><td><strong>Llamadas escritura / s</strong></td><td>Peticiones <code>write</code> por segundo para guardar datos.</td></tr>
-                    <tr><td><code>fork</code><span class="star-mark">&#9733;</span></td><td><strong>Creación procesos / s</strong></td><td>Nuevos procesos (copias de un programa) creados por s.</td></tr>
-                    <tr><td><code>exec</code><span class="star-mark">&#9733;</span></td><td><strong>Ejecución programas / s</strong></td><td>Programas distintos lanzados o ejecutados por segundo.</td></tr>
-                    <tr><td><code>rchar</code><span class="star-mark">&#9733;</span></td><td><strong>Caracteres leídos / s</strong></td><td>Total de bytes/caracteres leídos por llamadas <code>read</code>.</td></tr>
-                    <tr><td><code>wchar</code><span class="star-mark">&#9733;</span></td><td><strong>Caracteres escritos / s</strong></td><td>Total de bytes/caracteres escritos por llamadas <code>write</code>.</td></tr>
+                    <tr>
+                      <td><code>scall</code><span class="star-mark">&#9733;</span></td>
+                      <td><strong>Llamadas al sistema / s</strong></td>
+                      <td>Total de peticiones por segundo de los programas al SO.</td>
+                    </tr>
+                    <tr>
+                      <td><code>sread</code><span class="star-mark">&#9733;</span></td>
+                      <td><strong>Llamadas lectura / s</strong></td>
+                      <td>Peticiones <code>read</code> por segundo para leer datos.</td>
+                    </tr>
+                    <tr>
+                      <td><code>swrite</code></td>
+                      <td><strong>Llamadas escritura / s</strong></td>
+                      <td>Peticiones <code>write</code> por segundo para guardar datos.</td>
+                    </tr>
+                    <tr>
+                      <td><code>fork</code><span class="star-mark">&#9733;</span></td>
+                      <td><strong>Creación procesos / s</strong></td>
+                      <td>Nuevos procesos (copias de un programa) creados por s.</td>
+                    </tr>
+                    <tr>
+                      <td><code>exec</code><span class="star-mark">&#9733;</span></td>
+                      <td><strong>Ejecución programas / s</strong></td>
+                      <td>Programas distintos lanzados o ejecutados por segundo.</td>
+                    </tr>
+                    <tr>
+                      <td><code>rchar</code><span class="star-mark">&#9733;</span></td>
+                      <td><strong>Caracteres leídos / s</strong></td>
+                      <td>Total de bytes/caracteres leídos por llamadas <code>read</code>.</td>
+                    </tr>
+                    <tr>
+                      <td><code>wchar</code><span class="star-mark">&#9733;</span></td>
+                      <td><strong>Caracteres escritos / s</strong></td>
+                      <td>Total de bytes/caracteres escritos por llamadas <code>write</code>.</td>
+                    </tr>
                   </tbody>
                 </table>
               </div>
 
               <div class="note-strip burgundy" style="margin-top: auto; padding: 8px 12px; font-size: 11px;">
-                <strong>&#9733; Indicador de relevancia:</strong> señala las 10 variables con mayor correlación lineal absoluta respecto a <code class="ic" style="font-size:10.5px;">usr</code>. Datos íntegros: <strong>8,192 registros</strong> y <strong>0 nulos</strong>.
+                <strong>&#9733; Indicador de relevancia:</strong> señala las 10 variables con mayor correlación lineal
+                absoluta respecto a <code class="ic" style="font-size:10.5px;">usr</code>. Datos íntegros: <strong>8,192
+                  registros</strong> y <strong>0 nulos</strong>.
               </div>
             </div>
 
@@ -978,17 +1074,59 @@
               <div>
                 <div class="vg-title">C. Paginación y Fallos de Memoria Virtual (9 variables)</div>
                 <table class="v-table">
-                  <thead><tr><th style="width:17%;">Variable</th><th style="width:34%;">En español</th><th>Explicación sencilla</th></tr></thead>
+                  <thead>
+                    <tr>
+                      <th style="width:17%;">Variable</th>
+                      <th style="width:34%;">En español</th>
+                      <th>Explicación sencilla</th>
+                    </tr>
+                  </thead>
                   <tbody>
-                    <tr><td><code>pgout</code></td><td><strong>Solicitudes salida pág. / s</strong></td><td>Veces/s que el SO decide sacar datos de RAM al disco.</td></tr>
-                    <tr><td><code>ppgout</code></td><td><strong>Páginas enviadas disco / s</strong></td><td>Páginas movidas efectivamente de RAM al disco por s.</td></tr>
-                    <tr><td><code>pgfree</code></td><td><strong>Páginas liberadas / s</strong></td><td>Páginas pasadas por segundo a la lista de memoria libre.</td></tr>
-                    <tr><td><code>pgscan</code></td><td><strong>Páginas escaneadas / s</strong></td><td>Páginas revisadas por segundo para ver si pueden liberarse.</td></tr>
-                    <tr><td><code>atch</code></td><td><strong>Páginas recuperadas / s</strong></td><td>Páginas halladas aún en RAM, evitando leer desde disco.</td></tr>
-                    <tr><td><code>pgin</code></td><td><strong>Solicitudes entrada pág. / s</strong></td><td>Veces/s que el SO pide traer datos del disco hacia RAM.</td></tr>
-                    <tr><td><code>ppgin</code></td><td><strong>Páginas traídas disco / s</strong></td><td>Páginas reales cargadas del disco a la RAM por segundo.</td></tr>
-                    <tr><td><code>pflt</code><span class="star-mark">&#9733;</span></td><td><strong>Fallos por protección / s</strong></td><td>Avisos al modificar memoria compartida (<em>copy-on-write</em>).</td></tr>
-                    <tr><td><code>vflt</code><span class="star-mark">&#9733;</span></td><td><strong>Fallos por traducción / s</strong></td><td>Avisos cuando una dirección no está en tabla rápida RAM.</td></tr>
+                    <tr>
+                      <td><code>pgout</code></td>
+                      <td><strong>Solicitudes salida pág. / s</strong></td>
+                      <td>Veces/s que el SO decide sacar datos de RAM al disco.</td>
+                    </tr>
+                    <tr>
+                      <td><code>ppgout</code></td>
+                      <td><strong>Páginas enviadas disco / s</strong></td>
+                      <td>Páginas movidas efectivamente de RAM al disco por s.</td>
+                    </tr>
+                    <tr>
+                      <td><code>pgfree</code></td>
+                      <td><strong>Páginas liberadas / s</strong></td>
+                      <td>Páginas pasadas por segundo a la lista de memoria libre.</td>
+                    </tr>
+                    <tr>
+                      <td><code>pgscan</code></td>
+                      <td><strong>Páginas escaneadas / s</strong></td>
+                      <td>Páginas revisadas por segundo para ver si pueden liberarse.</td>
+                    </tr>
+                    <tr>
+                      <td><code>atch</code></td>
+                      <td><strong>Páginas recuperadas / s</strong></td>
+                      <td>Páginas halladas aún en RAM, evitando leer desde disco.</td>
+                    </tr>
+                    <tr>
+                      <td><code>pgin</code></td>
+                      <td><strong>Solicitudes entrada pág. / s</strong></td>
+                      <td>Veces/s que el SO pide traer datos del disco hacia RAM.</td>
+                    </tr>
+                    <tr>
+                      <td><code>ppgin</code></td>
+                      <td><strong>Páginas traídas disco / s</strong></td>
+                      <td>Páginas reales cargadas del disco a la RAM por segundo.</td>
+                    </tr>
+                    <tr>
+                      <td><code>pflt</code><span class="star-mark">&#9733;</span></td>
+                      <td><strong>Fallos por protección / s</strong></td>
+                      <td>Avisos al modificar memoria compartida (<em>copy-on-write</em>).</td>
+                    </tr>
+                    <tr>
+                      <td><code>vflt</code><span class="star-mark">&#9733;</span></td>
+                      <td><strong>Fallos por traducción / s</strong></td>
+                      <td>Avisos cuando una dirección no está en tabla rápida RAM.</td>
+                    </tr>
                   </tbody>
                 </table>
               </div>
@@ -996,11 +1134,29 @@
               <div>
                 <div class="vg-title">D. Cola de Procesos y Recursos Libres (3 variables)</div>
                 <table class="v-table">
-                  <thead><tr><th style="width:17%;">Variable</th><th style="width:34%;">En español</th><th>Explicación sencilla</th></tr></thead>
+                  <thead>
+                    <tr>
+                      <th style="width:17%;">Variable</th>
+                      <th style="width:34%;">En español</th>
+                      <th>Explicación sencilla</th>
+                    </tr>
+                  </thead>
                   <tbody>
-                    <tr><td><code>runqsz</code><span class="star-mark">&#9733;</span></td><td><strong>Cola de ejecución</strong></td><td>Procesos haciendo fila por CPU (2.ª corr.: <strong>−0.63</strong>).</td></tr>
-                    <tr><td><code>freemem</code></td><td><strong>Memoria RAM libre</strong></td><td>Páginas de RAM disponibles de inmediato para usuarios.</td></tr>
-                    <tr><td><code>freeswap</code><span class="star-mark">&#9733;</span></td><td><strong>Espacio libre de <em>swap</em></strong></td><td>Bloques de disco de respaldo (1.ª corr.: <strong>+0.68</strong>).</td></tr>
+                    <tr>
+                      <td><code>runqsz</code><span class="star-mark">&#9733;</span></td>
+                      <td><strong>Cola de ejecución</strong></td>
+                      <td>Procesos haciendo fila por CPU (2.ª corr.: <strong>−0.63</strong>).</td>
+                    </tr>
+                    <tr>
+                      <td><code>freemem</code></td>
+                      <td><strong>Memoria RAM libre</strong></td>
+                      <td>Páginas de RAM disponibles de inmediato para usuarios.</td>
+                    </tr>
+                    <tr>
+                      <td><code>freeswap</code><span class="star-mark">&#9733;</span></td>
+                      <td><strong>Espacio libre de <em>swap</em></strong></td>
+                      <td>Bloques de disco de respaldo (1.ª corr.: <strong>+0.68</strong>).</td>
+                    </tr>
                   </tbody>
                 </table>
               </div>
@@ -1028,21 +1184,27 @@
 
         <div class="slide-body" style="gap: 12px;">
           <div class="fig-box" style="flex: 1.35;">
-            <img src="imagenes/02_comportamiento_datos.png" alt="Comportamiento real de usr frente a freeswap, runqsz y vflt" />
+            <img src="imagenes/02_comportamiento_datos.png"
+              alt="Comportamiento real de usr frente a freeswap, runqsz y vflt" />
           </div>
 
           <div class="cols-3" style="flex: 0 0 auto;">
             <div class="note-strip" style="padding: 10px 14px; font-size: 12px;">
               <strong>¿Por qué no es una onda temporal?</strong><br />
-              A diferencia de una serie diaria de temperatura, <code class="ic">dataset_197.arff</code> viene barajado sin marca de tiempo (autocorrelación &approx; 0). La estructura real emerge al graficar <code class="ic">usr</code> sobre las variables físicas del kernel.
+              A diferencia de una serie diaria de temperatura, <code class="ic">dataset_197.arff</code> viene barajado
+              sin marca de tiempo (autocorrelación &approx; 0). La estructura real emerge al graficar <code
+                class="ic">usr</code> sobre las variables físicas del kernel.
             </div>
             <div class="note-strip burgundy" style="padding: 10px 14px; font-size: 12px;">
               <strong>Colapso por saturación (a y b):</strong><br />
-              Con <code class="ic">runqsz &lt; 10</code> y <em>swap</em> holgado, la CPU trabaja entre 80% y 98%. Al saturarse la cola (<code class="ic">runqsz &gt; 100</code>) o agotarse el <em>swap</em>, <code class="ic">usr</code> cae drásticamente a <strong>0%</strong>.
+              Con <code class="ic">runqsz &lt; 10</code> y <em>swap</em> holgado, la CPU trabaja entre 80% y 98%. Al
+              saturarse la cola (<code class="ic">runqsz &gt; 100</code>) o agotarse el <em>swap</em>, <code
+                class="ic">usr</code> cae drásticamente a <strong>0%</strong>.
             </div>
             <div class="note-strip forest" style="padding: 10px 14px; font-size: 12px;">
               <strong>Desgaste por paginación (c):</strong><br />
-              En el régimen activo, al crecer los fallos de página (<code class="ic">vflt</code> de 0 a 750 / s), el tiempo útil en modo usuario desciende de forma curva desde ~95% hasta ~65%.
+              En el régimen activo, al crecer los fallos de página (<code class="ic">vflt</code> de 0 a 750 / s), el
+              tiempo útil en modo usuario desciende de forma curva desde ~95% hasta ~65%.
             </div>
           </div>
         </div>
@@ -1072,16 +1234,21 @@
                 <img src="imagenes/01_distribucion_usr.png" alt="Distribución histograma y KDE de usr" />
               </div>
               <div class="note-strip" style="padding: 10px 14px; font-size: 12.2px;">
-                <strong>Asimetría negativa (−3.42):</strong> la carga típica se concentra entre <strong>81% y 94%</strong> (mediana 89.0%, media 83.97%), con un grupo aislado de <strong>283 eventos críticos en 0%</strong>.
+                <strong>Asimetría negativa (−3.42):</strong> la carga típica se concentra entre <strong>81% y
+                  94%</strong> (mediana 89.0%, media 83.97%), con un grupo aislado de <strong>283 eventos críticos en
+                  0%</strong>.
               </div>
             </div>
 
             <div style="display: flex; flex-direction: column; gap: 10px; min-height: 0;">
               <div class="fig-box">
-                <img src="imagenes/03_correlacion_top.png" alt="Mapa de calor de las 10 variables más correlacionadas con usr" />
+                <img src="imagenes/03_correlacion_top.png"
+                  alt="Mapa de calor de las 10 variables más correlacionadas con usr" />
               </div>
               <div class="note-strip burgundy" style="padding: 10px 14px; font-size: 12.2px;">
-                <strong>Multicolinealidad severa:</strong> <code class="ic">vflt</code>, <code class="ic">pflt</code> y <code class="ic">fork</code> superan <strong>r = 0.93</strong> entre sí, lo que inestabiliza los signos de la Regresión Lineal ordinaria.
+                <strong>Multicolinealidad severa:</strong> <code class="ic">vflt</code>, <code class="ic">pflt</code> y
+                <code class="ic">fork</code> superan <strong>r = 0.93</strong> entre sí, lo que inestabiliza los signos
+                de la Regresión Lineal ordinaria.
               </div>
             </div>
           </div>
@@ -1106,10 +1273,19 @@
         </header>
 
         <div class="slide-body" style="gap: 20px;">
-          <div class="note-strip" style="background: var(--ink); color: #FFFFFF; border-left: 5px solid var(--gold); padding: 18px 24px;">
-            <div style="font-size: 10.5px; text-transform: uppercase; letter-spacing: 1.5px; color: #E3C37A; font-weight: 700; margin-bottom: 6px;">Objetivo General</div>
+          <div class="note-strip"
+            style="background: var(--ink); color: #FFFFFF; border-left: 5px solid var(--gold); padding: 18px 24px;">
+            <div
+              style="font-size: 10.5px; text-transform: uppercase; letter-spacing: 1.5px; color: #E3C37A; font-weight: 700; margin-bottom: 6px;">
+              Objetivo General</div>
             <div style="font-family: var(--font-serif); font-size: 17.5px; line-height: 1.45; color: #FFFFFF;">
-              Implementar, calibrar formalmente y comparar cinco modelos de regresión supervisada para predecir el porcentaje de uso de CPU en modo usuario (<code style="background:rgba(255,255,255,0.16);padding:1px 6px;font-family:var(--font-mono);font-size:15px;">usr</code>) en el dataset <code style="background:rgba(255,255,255,0.16);padding:1px 6px;font-family:var(--font-mono);font-size:15px;">cpu_act</code>, evaluando su capacidad predictiva, su comprensión del problema y la complejidad asintótica de sus estructuras de datos internas.
+              Implementar, calibrar formalmente y comparar cinco modelos de regresión supervisada para predecir el
+              porcentaje de uso de CPU en modo usuario (<code
+                style="background:rgba(255,255,255,0.16);padding:1px 6px;font-family:var(--font-mono);font-size:15px;">usr</code>)
+              en el dataset <code
+                style="background:rgba(255,255,255,0.16);padding:1px 6px;font-family:var(--font-mono);font-size:15px;">cpu_act</code>,
+              evaluando su capacidad predictiva, su comprensión del problema y la complejidad asintótica de sus
+              estructuras de datos internas.
             </div>
           </div>
 
@@ -1118,12 +1294,16 @@
               <div class="editorial-block accent-steel">
                 <div class="block-num">01</div>
                 <div class="block-title">Caracterización Física y Exploratoria</div>
-                <p class="block-text">Analizar la distribución asimétrica de <code class="ic">usr</code>, traducir las 22 variables de telemetría y graficar las curvas no lineales frente a los contadores dominantes del sistema operativo.</p>
+                <p class="block-text">Analizar la distribución asimétrica de <code class="ic">usr</code>, traducir las
+                  22 variables de telemetría y graficar las curvas no lineales frente a los contadores dominantes del
+                  sistema operativo.</p>
               </div>
               <div class="editorial-block accent-burgundy">
                 <div class="block-num">03</div>
                 <div class="block-title">Interpretación Geométrica de Modelos</div>
-                <p class="block-text">Contrastar visualmente cómo cada modelo (RL, KNNR, DTR, SVMR y ANNR) interpreta la función real de los datos, además de sus residuales y métricas <code class="ic">MSE, RMSE, MAE, R²</code>.</p>
+                <p class="block-text">Contrastar visualmente cómo cada modelo (RL, KNNR, DTR, SVMR y ANNR) interpreta la
+                  función real de los datos, además de sus residuales y métricas <code
+                    class="ic">MSE, RMSE, MAE, R²</code>.</p>
               </div>
             </div>
 
@@ -1131,19 +1311,23 @@
               <div class="editorial-block accent-gold">
                 <div class="block-num">02</div>
                 <div class="block-title">Ajuste Formal sin Fuga de Datos</div>
-                <p class="block-text">Aplicar partición 80/20 con <code class="ic">StandardScaler</code> estricto sobre entrenamiento y seleccionar cada hiperparámetro mediante Validación Cruzada (<code class="ic">K-Fold CV</code> y <code class="ic">GridSearchCV</code>).</p>
+                <p class="block-text">Aplicar partición 80/20 con <code class="ic">StandardScaler</code> estricto sobre
+                  entrenamiento y seleccionar cada hiperparámetro mediante Validación Cruzada (<code
+                    class="ic">K-Fold CV</code> y <code class="ic">GridSearchCV</code>).</p>
               </div>
               <div class="editorial-block accent-forest">
                 <div class="block-num">04</div>
                 <div class="block-title">Análisis Asintótico Independiente del Hardware</div>
-                <p class="block-text">Sustituir tiempos empíricos dependientes del equipo por curvas asintóticas en notación <strong>Big-O</strong> para entrenamiento e inferencia según cada estructura de datos.</p>
+                <p class="block-text">Sustituir tiempos empíricos dependientes del equipo por curvas asintóticas en
+                  notación <strong>Big-O</strong> para entrenamiento e inferencia según cada estructura de datos.</p>
               </div>
             </div>
           </div>
         </div>
 
         <footer class="slide-footer">
-          <span><strong>UNA Puno</strong> · Escuela Profesional de Ingeniería de Sistemas · Estructura de Datos Avanzadas</span>
+          <span><strong>UNA Puno</strong> · Escuela Profesional de Ingeniería de Sistemas · Estructura de Datos
+            Avanzadas</span>
           <span class="page-num">06 / 14</span>
         </footer>
       </section>
@@ -1165,55 +1349,67 @@
             <div class="step-col">
               <div class="s-idx">ETAPA 01</div>
               <h4>Ingesta y Validación</h4>
-              <p>Lectura de <code class="ic">dataset_197.arff</code> con <code class="ic">scipy.io.arff</code> hacia <code class="ic">DataFrame</code> (<code class="ic">float64</code>). Integridad verificada: 0 nulos y 0 duplicados.</p>
+              <p>Lectura de <code class="ic">dataset_197.arff</code> con <code class="ic">scipy.io.arff</code> hacia
+                <code class="ic">DataFrame</code> (<code class="ic">float64</code>). Integridad verificada: 0 nulos y 0
+                duplicados.</p>
             </div>
             <div class="step-col">
               <div class="s-idx">ETAPA 02</div>
               <h4>Partición 80 / 20</h4>
-              <p>División fija (<code class="ic">random_state=42</code>): <strong>6,553</strong> registros para entrenamiento/CV y <strong>1,639</strong> reservados intactos para prueba final.</p>
+              <p>División fija (<code class="ic">random_state=42</code>): <strong>6,553</strong> registros para
+                entrenamiento/CV y <strong>1,639</strong> reservados intactos para prueba final.</p>
             </div>
             <div class="step-col">
               <div class="s-idx">ETAPA 03</div>
               <h4>Escalado Estricto</h4>
-              <p><code class="ic">StandardScaler</code> ajustado <strong>solo en X_train</strong> y almacenado en matrices densas <code class="ic">ndarray</code> C-contiguas (localidad de caché L1/L2).</p>
+              <p><code class="ic">StandardScaler</code> ajustado <strong>solo en X_train</strong> y almacenado en
+                matrices densas <code class="ic">ndarray</code> C-contiguas (localidad de caché L1/L2).</p>
             </div>
             <div class="step-col">
               <div class="s-idx">ETAPA 04</div>
               <h4>Tuning CV y Prueba</h4>
-              <p>Búsqueda de hiperparámetros por <code class="ic">K-Fold CV</code> en entrenamiento, entrenamiento final y evaluación uniforme en <code class="ic">X_test</code>.</p>
+              <p>Búsqueda de hiperparámetros por <code class="ic">K-Fold CV</code> en entrenamiento, entrenamiento final
+                y evaluación uniforme en <code class="ic">X_test</code>.</p>
             </div>
           </div>
 
           <div style="border-top: 1.5px solid var(--ink); padding-top: 14px;">
-            <div style="font-size: 11.2px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin-bottom: 10px;">
+            <div
+              style="font-size: 11.2px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin-bottom: 10px;">
               Métricas de Desempeño Predictivo y Complejidad Estructural
             </div>
             <div class="steps-4">
               <div style="border: 1px solid var(--rule); padding: 12px 14px; background: var(--paper);">
                 <div style="font-weight: 800; color: var(--ink); font-size: 14px;">MSE</div>
                 <div class="formula-box">(1/n) &Sigma; (y<sub>i</sub> &minus; &ycirc;<sub>i</sub>)&sup2;</div>
-                <div style="font-size: 11.8px; color: var(--muted);">Penaliza cuadráticamente errores grandes en caídas bruscas de CPU.</div>
+                <div style="font-size: 11.8px; color: var(--muted);">Penaliza cuadráticamente errores grandes en caídas
+                  bruscas de CPU.</div>
               </div>
               <div style="border: 1px solid var(--rule); padding: 12px 14px; background: var(--paper);">
                 <div style="font-weight: 800; color: var(--ink); font-size: 14px;">RMSE (% CPU)</div>
                 <div class="formula-box">&radic;MSE</div>
-                <div style="font-size: 11.8px; color: var(--muted);">Error típico en las mismas unidades porcentuales de <code class="ic">usr</code>.</div>
+                <div style="font-size: 11.8px; color: var(--muted);">Error típico en las mismas unidades porcentuales de
+                  <code class="ic">usr</code>.</div>
               </div>
               <div style="border: 1px solid var(--rule); padding: 12px 14px; background: var(--paper);">
                 <div style="font-weight: 800; color: var(--ink); font-size: 14px;">MAE y R²</div>
                 <div class="formula-box">1 &minus; SS<sub>res</sub> / SS<sub>tot</sub></div>
-                <div style="font-size: 11.8px; color: var(--muted);">Error absoluto promedio y proporción de varianza explicada (máx. 1.0).</div>
+                <div style="font-size: 11.8px; color: var(--muted);">Error absoluto promedio y proporción de varianza
+                  explicada (máx. 1.0).</div>
               </div>
               <div style="border: 1px solid var(--rule); padding: 12px 14px; background: var(--surface);">
                 <div style="font-weight: 800; color: var(--burgundy); font-size: 14px;">Complejidad O(·)</div>
                 <div class="formula-box">T<sub>fit</sub>(n), T<sub>pred</sub>(n)</div>
-                <div style="font-size: 11.8px; color: var(--muted);">Crecimiento asintótico independiente del CPU, RAM o momento de ejecución.</div>
+                <div style="font-size: 11.8px; color: var(--muted);">Crecimiento asintótico independiente del CPU, RAM o
+                  momento de ejecución.</div>
               </div>
             </div>
           </div>
 
           <div class="note-strip">
-            <strong>Por qué evitamos tiempos en segundos:</strong> los milisegundos varían según la arquitectura del procesador, temperatura y procesos en segundo plano. La notación asintótica <strong>Big-O</strong> ofrece una comparación objetiva y universal de la escalabilidad.
+            <strong>Por qué evitamos tiempos en segundos:</strong> los milisegundos varían según la arquitectura del
+            procesador, temperatura y procesos en segundo plano. La notación asintótica <strong>Big-O</strong> ofrece
+            una comparación objetiva y universal de la escalabilidad.
           </div>
         </div>
 
@@ -1238,35 +1434,42 @@
         <div class="slide-body" style="gap: 10px;">
           <div style="display: grid; grid-template-columns: 1.72fr 0.78fr; gap: 16px; flex: 1; min-height: 0;">
             <div class="fig-box" style="padding: 6px;">
-              <img src="imagenes/04_ajuste_hiperparametros.png" alt="Gráficos de validación cruzada y GridSearchCV para los 4 modelos ajustables" />
+              <img src="imagenes/04_ajuste_hiperparametros.png"
+                alt="Gráficos de validación cruzada y GridSearchCV para los 4 modelos ajustables" />
             </div>
 
             <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 9px;">
               <div class="editorial-block accent-steel" style="padding-top: 8px; gap: 4px;">
                 <div class="block-title" style="font-size: 13.8px;">a) KNNR — Curva de Validación</div>
                 <p class="block-text" style="font-size: 11.8px;">
-                  5-Fold CV sobre <code class="ic">k &isin; [1..31]</code>. El pico ocurre en <strong>k = 3</strong> (<code class="ic">R²_CV = 0.9387</code>); valores mayores promedian vecinos lejanos y degradan el ajuste.
+                  5-Fold CV sobre <code class="ic">k &isin; [1..31]</code>. El pico ocurre en <strong>k = 3</strong>
+                  (<code class="ic">R²_CV = 0.9387</code>); valores mayores promedian vecinos lejanos y degradan el
+                  ajuste.
                 </p>
               </div>
 
               <div class="editorial-block accent-gold" style="padding-top: 8px; gap: 4px;">
                 <div class="block-title" style="font-size: 13.8px;">b) DTR — Control de Overfitting</div>
                 <p class="block-text" style="font-size: 11.8px;">
-                  Al superar <strong>max_depth = 10</strong> (<code class="ic">R²_CV = 0.9698</code>), entrenamiento sube a 0.9999 pero validación cae: prueba directa del inicio de sobreajuste.
+                  Al superar <strong>max_depth = 10</strong> (<code class="ic">R²_CV = 0.9698</code>), entrenamiento
+                  sube a 0.9999 pero validación cae: prueba directa del inicio de sobreajuste.
                 </p>
               </div>
 
               <div class="editorial-block accent-burgundy" style="padding-top: 8px; gap: 4px;">
                 <div class="block-title" style="font-size: 13.8px;">c) SVMR — GridSearchCV 2D</div>
                 <p class="block-text" style="font-size: 11.8px;">
-                  Búsqueda sobre 20 pares <code class="ic">C × &gamma;</code>. El óptimo global emerge en <strong>C = 300, &gamma; = 0.01</strong> (<code class="ic">R²_CV = 0.9687</code>).
+                  Búsqueda sobre 20 pares <code class="ic">C × &gamma;</code>. El óptimo global emerge en <strong>C =
+                    300, &gamma; = 0.01</strong> (<code class="ic">R²_CV = 0.9687</code>).
                 </p>
               </div>
 
               <div class="editorial-block accent-forest" style="padding-top: 8px; gap: 4px;">
                 <div class="block-title" style="font-size: 13.8px;">d) ANNR y Reg. Lineal</div>
                 <p class="block-text" style="font-size: 11.8px;">
-                  CV confirma que 3 capas <strong>(128, 64, 32)</strong> supera a 1 y 2 capas (<code class="ic">R²_CV = 0.9775</code>) con menos parámetros. <strong>Reg. Lineal</strong> tiene solución exacta (SVD), sin tuning.
+                  CV confirma que 3 capas <strong>(128, 64, 32)</strong> supera a 1 y 2 capas (<code
+                    class="ic">R²_CV = 0.9775</code>) con menos parámetros. <strong>Reg. Lineal</strong> tiene solución
+                  exacta (SVD), sin tuning.
                 </p>
               </div>
             </div>
@@ -1305,14 +1508,16 @@
             <tbody>
               <tr class="row-winner">
                 <td><span class="m-swatch" style="background:var(--forest);"></span>ANNR (MLP)</td>
-                <td><code class="ic">(128, 64, 32)</code>, <code class="ic">relu</code>, <code class="ic">early_stopping=True</code></td>
+                <td><code class="ic">(128, 64, 32)</code>, <code class="ic">relu</code>, <code
+                    class="ic">early_stopping=True</code></td>
                 <td><strong>Matrices densas de pesos</strong> por capas + Adam</td>
                 <td>13,185 parámetros · 4 matrices · 89 épocas</td>
                 <td><strong>O(E·n·W)</strong> / <strong>O(W)</strong></td>
               </tr>
               <tr class="row-second">
                 <td><span class="m-swatch" style="background:var(--steel);"></span>SVMR (RBF)</td>
-                <td><code class="ic">kernel='rbf'</code>, <code class="ic">C=300</code>, <code class="ic">&gamma;=0.01</code>, <code class="ic">&epsilon;=0.5</code></td>
+                <td><code class="ic">kernel='rbf'</code>, <code class="ic">C=300</code>, <code
+                    class="ic">&gamma;=0.01</code>, <code class="ic">&epsilon;=0.5</code></td>
                 <td><strong>Matriz de Kernel RBF</strong> y <strong>Vectores de Soporte</strong></td>
                 <td>5,231 vectores de soporte (79.8% de train)</td>
                 <td>O(n²·d)–O(n³) / O(n<sub>sv</sub>·d)</td>
@@ -1344,11 +1549,15 @@
           <div class="cols-2" style="flex: 0 0 auto; gap: 18px;">
             <div class="note-strip forest">
               <strong>Ventaja estructural de ANNR y DTR en inferencia:</strong><br />
-              Una vez entrenados, tanto el árbol binario (<code class="ic">O(h)</code> = 10 comparaciones) como las matrices de la red (<code class="ic">O(W)</code>) predicen en tiempo <strong>constante respecto al tamaño n</strong> de los datos históricos.
+              Una vez entrenados, tanto el árbol binario (<code class="ic">O(h)</code> = 10 comparaciones) como las
+              matrices de la red (<code class="ic">O(W)</code>) predicen en tiempo <strong>constante respecto al tamaño
+                n</strong> de los datos históricos.
             </div>
             <div class="note-strip burgundy">
               <strong>* Cuello de botella en SVMR y KNNR (d = 21):</strong><br />
-              SVMR almacena 5,231 vectores de soporte (<code class="ic">O(n<sub>sv</sub>·d)</code>) y el <strong>KD-Tree</strong> sufre la maldición de la dimensionalidad en 21 ejes, obligando a visitar una fracción creciente del árbol al consultar.
+              SVMR almacena 5,231 vectores de soporte (<code class="ic">O(n<sub>sv</sub>·d)</code>) y el
+              <strong>KD-Tree</strong> sufre la maldición de la dimensionalidad en 21 ejes, obligando a visitar una
+              fracción creciente del árbol al consultar.
             </div>
           </div>
         </div>
@@ -1388,7 +1597,8 @@
             <tbody>
               <tr class="row-winner">
                 <td class="ctr">1.º</td>
-                <td><span class="m-swatch" style="background:var(--forest);"></span>&#9733; ANNR — MLP (128, 64, 32)</td>
+                <td><span class="m-swatch" style="background:var(--forest);"></span>&#9733; ANNR — MLP (128, 64, 32)
+                </td>
                 <td class="num" style="color: var(--forest);">0.9753</td>
                 <td class="num" style="color: var(--forest);">2.7200</td>
                 <td class="num">1.9172</td>
@@ -1445,7 +1655,8 @@
             </div>
 
             <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 10px;">
-              <div class="note-strip forest" style="flex:1; display:flex; flex-direction:column; justify-content:center;">
+              <div class="note-strip forest"
+                style="flex:1; display:flex; flex-direction:column; justify-content:center;">
                 <strong style="font-size: 16px; color: var(--forest);">−69.4% de RMSE</strong>
                 <span>ANNR reduce el error de 8.88% (lineal) a solo 2.72% de CPU.</span>
               </div>
@@ -1453,7 +1664,8 @@
                 <strong style="font-size: 16px; color: var(--ink);">+23.8 puntos en R²</strong>
                 <span>Brecha confirmada entre modelado no lineal y enfoque lineal.</span>
               </div>
-              <div class="note-strip burgundy" style="flex:1; display:flex; flex-direction:column; justify-content:center;">
+              <div class="note-strip burgundy"
+                style="flex:1; display:flex; flex-direction:column; justify-content:center;">
                 <strong style="font-size: 16px; color: var(--burgundy);">Impacto del Tuning CV</strong>
                 <span>KNNR mejoró de 0.9255 (k=7) a <strong>0.9397</strong> (k=3) sin leakage.</span>
               </div>
@@ -1481,27 +1693,33 @@
 
         <div class="slide-body" style="gap: 10px;">
           <div class="fig-box" style="flex: 1.5; padding: 6px;">
-            <img src="imagenes/06_comprension_modelos.png" alt="Cómo cada modelo ajusta la curva física vflt y sigue el perfil real de carga" />
+            <img src="imagenes/06_comprension_modelos.png"
+              alt="Cómo cada modelo ajusta la curva física vflt y sigue el perfil real de carga" />
           </div>
 
           <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; flex: 0 0 auto;">
             <div class="note-strip burgundy" style="padding: 8px 11px; font-size: 11.4px;">
-              <strong>Regresión Lineal:</strong> por la multicolinealidad (<code class="ic">r=0.94</code>), invierte incluso la pendiente sobre <code class="ic">vflt</code> y oscila fuertemente en el perfil real.
+              <strong>Regresión Lineal:</strong> por la multicolinealidad (<code class="ic">r=0.94</code>), invierte
+              incluso la pendiente sobre <code class="ic">vflt</code> y oscila fuertemente en el perfil real.
             </div>
             <div class="note-strip forest" style="padding: 8px 11px; font-size: 11.4px;">
-              <strong>&#9733; ANNR y SVMR:</strong> aprenden curvas suaves coherentes con la nube real gris y siguen con fidelidad el salto desde <strong>0%</strong> hasta <strong>99%</strong>.
+              <strong>&#9733; ANNR y SVMR:</strong> aprenden curvas suaves coherentes con la nube real gris y siguen con
+              fidelidad el salto desde <strong>0%</strong> hasta <strong>99%</strong>.
             </div>
             <div class="note-strip" style="padding: 8px 11px; font-size: 11.4px; border-left-color: var(--ochre);">
-              <strong>DTR (Árbol CART):</strong> aproxima el fenómeno mediante <strong>escalones horizontales</strong> discretos, reflejo directo de sus cortes ortogonales.
+              <strong>DTR (Árbol CART):</strong> aproxima el fenómeno mediante <strong>escalones horizontales</strong>
+              discretos, reflejo directo de sus cortes ortogonales.
             </div>
             <div class="note-strip" style="padding: 8px 11px; font-size: 11.4px; border-left-color: var(--indigo);">
-              <strong>KNNR (KD-Tree):</strong> forma pequeñas mesetas locales y se aplana cuando <code class="ic">vflt &gt; 400</code> al escasear vecinos cercanos en 21 dimensiones.
+              <strong>KNNR (KD-Tree):</strong> forma pequeñas mesetas locales y se aplana cuando <code
+                class="ic">vflt &gt; 400</code> al escasear vecinos cercanos en 21 dimensiones.
             </div>
           </div>
         </div>
 
         <footer class="slide-footer">
-          <span><strong>UNA Puno</strong> · Visualización Comparativa del Comportamiento Aprendido por Cada Algoritmo</span>
+          <span><strong>UNA Puno</strong> · Visualización Comparativa del Comportamiento Aprendido por Cada
+            Algoritmo</span>
           <span class="page-num">11 / 14</span>
         </footer>
       </section>
@@ -1525,7 +1743,8 @@
                 <img src="imagenes/07_real_vs_predicho.png" alt="Valores reales vs predichos por modelo" />
               </div>
               <div class="note-strip" style="padding: 9px 13px; font-size: 11.8px;">
-                <strong>Ajuste sobre y = x:</strong> ANNR y SVMR ciñen la nube a la diagonal en todo el rango [0%, 99%]; Regresión Lineal predice valores imposibles <strong>&gt; 100%</strong> y falla en 0%.
+                <strong>Ajuste sobre y = x:</strong> ANNR y SVMR ciñen la nube a la diagonal en todo el rango [0%, 99%];
+                Regresión Lineal predice valores imposibles <strong>&gt; 100%</strong> y falla en 0%.
               </div>
             </div>
 
@@ -1534,7 +1753,8 @@
                 <img src="imagenes/08_analisis_errores.png" alt="Análisis de distribución de residuales" />
               </div>
               <div class="note-strip forest" style="padding: 9px 13px; font-size: 11.8px;">
-                <strong>Residuales centrados y estrechos:</strong> ANNR (&sigma; = 2.71) y SVMR (&sigma; = 2.92) reducen en más de <strong>3×</strong> la dispersión de errores frente a Regresión Lineal (&sigma; = 8.87).
+                <strong>Residuales centrados y estrechos:</strong> ANNR (&sigma; = 2.71) y SVMR (&sigma; = 2.92) reducen
+                en más de <strong>3×</strong> la dispersión de errores frente a Regresión Lineal (&sigma; = 8.87).
               </div>
             </div>
           </div>
@@ -1560,21 +1780,27 @@
 
         <div class="slide-body" style="gap: 12px;">
           <div class="fig-box" style="flex: 1.45; padding: 6px;">
-            <img src="imagenes/09_complejidad_asintotica.png" alt="Curvas asintóticas de complejidad de entrenamiento e inferencia" />
+            <img src="imagenes/09_complejidad_asintotica.png"
+              alt="Curvas asintóticas de complejidad de entrenamiento e inferencia" />
           </div>
 
           <div class="cols-3" style="flex: 0 0 auto; gap: 14px;">
             <div class="note-strip" style="padding: 9px 13px; font-size: 11.8px;">
               <strong>Escalamiento en Entrenamiento (a):</strong><br />
-              SVMR crece cuadráticamente (<code class="ic">O(n²·d)</code>) y termina superando a ANNR (<code class="ic">O(E·n·W)</code>, lineal en <code class="ic">n</code>) cuando la base de datos crece hacia 10⁵ registros.
+              SVMR crece cuadráticamente (<code class="ic">O(n²·d)</code>) y termina superando a ANNR (<code
+                class="ic">O(E·n·W)</code>, lineal en <code class="ic">n</code>) cuando la base de datos crece hacia 10⁵
+              registros.
             </div>
             <div class="note-strip forest" style="padding: 9px 13px; font-size: 11.8px;">
               <strong>Inferencia Constante en n (b):</strong><br />
-              <strong>DTR</strong> (<code class="ic">O(h)</code>), <strong>RL</strong> (<code class="ic">O(d)</code>) y <strong>ANNR</strong> (<code class="ic">O(W)</code>) son rectas horizontales: predecir cuesta exactamente lo mismo con 10³ o 10⁶ datos.
+              <strong>DTR</strong> (<code class="ic">O(h)</code>), <strong>RL</strong> (<code class="ic">O(d)</code>) y
+              <strong>ANNR</strong> (<code class="ic">O(W)</code>) son rectas horizontales: predecir cuesta exactamente
+              lo mismo con 10³ o 10⁶ datos.
             </div>
             <div class="note-strip burgundy" style="padding: 9px 13px; font-size: 11.8px;">
               <strong>Límite de SVMR y KNNR al consultar:</strong><br />
-              En ambos, el costo de predicción crece con <code class="ic">n</code> (vectores de soporte en SVMR; pérdida de poda del KD-Tree en <code class="ic">d = 21</code> dimensiones).
+              En ambos, el costo de predicción crece con <code class="ic">n</code> (vectores de soporte en SVMR; pérdida
+              de poda del KD-Tree en <code class="ic">d = 21</code> dimensiones).
             </div>
           </div>
         </div>
@@ -1603,11 +1829,14 @@
               <div class="block-num" style="color: var(--forest);">01</div>
               <div class="block-title">Modelo Ganador: ANNR</div>
               <p class="block-text">
-                La arquitectura de 3 capas <strong>(128, 64, 32)</strong> validada por CV lideró todas las métricas (<strong>R² = 0.9753</strong>, <strong>RMSE = 2.72%</strong>, <strong>MAE = 1.92%</strong>) con solo 13,185 parámetros.
+                La arquitectura de 3 capas <strong>(128, 64, 32)</strong> validada por CV lideró todas las métricas
+                (<strong>R² = 0.9753</strong>, <strong>RMSE = 2.72%</strong>, <strong>MAE = 1.92%</strong>) con solo
+                13,185 parámetros.
               </p>
               <ul class="clean-list">
                 <li>Comprende tanto las curvas suaves como el colapso a 0%.</li>
-                <li>Escala linealmente en entrenamiento <code class="ic">O(E·n·W)</code> y en costo constante <code class="ic">O(W)</code> al predecir.</li>
+                <li>Escala linealmente en entrenamiento <code class="ic">O(E·n·W)</code> y en costo constante <code
+                    class="ic">O(W)</code> al predecir.</li>
               </ul>
             </div>
 
@@ -1615,11 +1844,14 @@
               <div class="block-num" style="color: var(--steel);">02</div>
               <div class="block-title">2.º Lugar: SVMR (RBF)</div>
               <p class="block-text">
-                Calibrado mediante <code class="ic">GridSearchCV</code> (<code class="ic">C=300, &gamma;=0.01</code>), alcanza <strong>R² = 0.9715</strong> y <strong>RMSE = 2.92%</strong> con residuales altamente simétricos (&mu; = −0.08).
+                Calibrado mediante <code class="ic">GridSearchCV</code> (<code class="ic">C=300, &gamma;=0.01</code>),
+                alcanza <strong>R² = 0.9715</strong> y <strong>RMSE = 2.92%</strong> con residuales altamente simétricos
+                (&mu; = −0.08).
               </p>
               <ul class="clean-list">
                 <li>Excelente precisión para conjuntos medianos como <code class="ic">cpu_act</code>.</li>
-                <li>Su límite asintótico <code class="ic">O(n²·d)</code> y <code class="ic">5,231</code> vectores de soporte restringen su escalabilidad masiva.</li>
+                <li>Su límite asintótico <code class="ic">O(n²·d)</code> y <code class="ic">5,231</code> vectores de
+                  soporte restringen su escalabilidad masiva.</li>
               </ul>
             </div>
 
@@ -1627,11 +1859,13 @@
               <div class="block-num" style="color: var(--ochre);">03</div>
               <div class="block-title">Eficiencia Estructural: DTR</div>
               <p class="block-text">
-                El árbol binario CART (<code class="ic">max_depth=10</code>, 881 nodos) logra <strong>R² = 0.9649</strong> con el mejor costo asintótico en inferencia: <strong>O(h) = 10 comparaciones</strong>.
+                El árbol binario CART (<code class="ic">max_depth=10</code>, 881 nodos) logra <strong>R² =
+                  0.9649</strong> con el mejor costo asintótico en inferencia: <strong>O(h) = 10 comparaciones</strong>.
               </p>
               <ul class="clean-list">
                 <li>Recomendado si el entorno exige mínima memoria o reentrenamiento frecuente.</li>
-                <li>Regresión Lineal (<code class="ic">R² = 0.7371</code>) resulta inadecuada ante la no linealidad y multicolinealidad.</li>
+                <li>Regresión Lineal (<code class="ic">R² = 0.7371</code>) resulta inadecuada ante la no linealidad y
+                  multicolinealidad.</li>
               </ul>
             </div>
           </div>
@@ -1639,7 +1873,10 @@
           <div class="repo-bar">
             <div>
               <h4>Código Fuente, Notebook Ejecutado y Gráficos (300 DPI)</h4>
-              <p>Incluye <code style="color:#E3C37A;font-family:var(--font-mono);">proyecto_regresion_cpu_act.ipynb</code> con toda la Validación Cruzada, <code style="color:#E3C37A;font-family:var(--font-mono);">dataset_197.arff</code> y esta presentación.</p>
+              <p>Incluye <code
+                  style="color:#E3C37A;font-family:var(--font-mono);">proyecto_regresion_cpu_act.ipynb</code> con toda
+                la Validación Cruzada, <code style="color:#E3C37A;font-family:var(--font-mono);">dataset_197.arff</code>
+                y esta presentación.</p>
             </div>
             <a class="repo-link" href="https://github.com/OwerSis/cpu_act" target="_blank" rel="noopener noreferrer">
               https://github.com/OwerSis/cpu_act
@@ -1652,7 +1889,8 @@
         </div>
 
         <footer class="slide-footer">
-          <span><strong>Royer Apaza Quispe</strong> · Aplicación y Análisis Comparativo de Modelos de Regresión (cpu_act)</span>
+          <span><strong>Royer Apaza Quispe</strong> · Aplicación y Análisis Comparativo de Modelos de Regresión
+            (cpu_act)</span>
           <span class="page-num">14 / 14</span>
         </footer>
       </section>
@@ -1735,4 +1973,5 @@
     })();
   </script>
 </body>
+
 </html>

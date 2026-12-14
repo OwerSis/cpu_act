@@ -27,7 +27,7 @@ cpu_act/
 ├── dataset_197.arff                                                           # Dataset original DELVE (8,192 x 22, ARFF)
 ├── proyecto_regresion_cpu_act.ipynb                                           # Notebook ejecutado y reproducible (random_state=42)
 ├── presentacion.html                                                          # Presentación editorial 16:9 (14 slides, lista para PDF)
-├── Aplicación y Análisis Comparativo de Modelos de Regresión — cpu_act _ UNA Puno.pdf
+├── presentacion_cpu_act.pdf                                                   # Presentación exportada a PDF (14 páginas 16:9)
 ├── imagenes/                                                                  # 9 gráficos científicos a 300 DPI
 │   ├── 01_distribucion_usr.png
 │   ├── 02_comportamiento_datos.png
